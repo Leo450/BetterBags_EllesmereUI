@@ -6,7 +6,7 @@ A BetterBags theme that brings the dark, flat aesthetic of EllesmereUI into your
 
 ## What it does
 
-Registers a custom theme for [BetterBags](https://github.com/myrroddin/betterbags) that visually matches the [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) interface style — dark panels, accent highlights, flat tabs, and quality-colored item borders.
+Registers a custom theme for [BetterBags](https://github.com/myrroddin/betterbags) that visually matches the [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) interface style, dark panels, accent highlights, flat tabs, and quality-colored item borders.
 
 ## Requirements
 
@@ -20,13 +20,14 @@ Registers a custom theme for [BetterBags](https://github.com/myrroddin/betterbag
 
 1. Install the addon alongside BetterBags and EllesmereUI
 2. Open your bag (`B`)
-3. Click the **BetterBags** settings icon and go to **Themes**
-4. Select **EllesmereUI** from the theme list
+3. Left click the bag icon and click on **Open Options Screen**
+4. Click on the **Theme** tab
+5. Select **EllesmereUI** from the theme list
 
 ## Recommended setting
 
 > **Set the BetterBags background opacity to 100%.**
-> The theme uses a full background image that is designed to be fully opaque. Lower opacity values will make the window look washed out. You can adjust this in BetterBags settings under **Size & Opacity**.
+> The theme uses a full background image that is designed to be fully opaque. Lower opacity values will make the window look washed out. You can adjust this in BetterBags settings under **Backpack > Opacity**.
 
 ## Disclaimer
 
