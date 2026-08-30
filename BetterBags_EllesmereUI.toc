@@ -1,0 +1,12 @@
+## Interface: 11503, 40400, 110002, 120007
+
+## Title: BetterBags - EllesmereUI
+## Author: Liwwo
+## Version: v0.1.0
+## X-License: MIT
+
+## Dependencies: BetterBags, EllesmereUI
+
+## Notes: BetterBags theme matching the EllesmereUI aesthetic.
+
+main.lua
