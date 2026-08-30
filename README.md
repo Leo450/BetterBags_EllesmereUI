@@ -6,19 +6,15 @@ A BetterBags theme that brings the dark, flat aesthetic of EllesmereUI into your
 
 ## What it does
 
-This addon registers a custom theme for [BetterBags](https://github.com/myrroddin/betterbags) that visually matches the [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) interface style:
-
-- **Background** — uses EllesmereUI's `modern_blizz.png` panel texture
-- **Header** — dark top bar with accent-colored edge, bag icon, search box, and close button
-- **Footer** — EllesmereUI-style dark footer strip behind the currency and gold display
-- **Tabs** — flat dark tabs with accent underline for the active tab and EllesmereUI icons
-- **Item buttons** — square icons with quality-colored pixel borders, no rounded mask
-- **Separators** — subtle 1px dividers between header, content, and footer, matching EllesmereUI's window style
+Registers a custom theme for [BetterBags](https://github.com/myrroddin/betterbags) that visually matches the [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui) interface style — dark panels, accent highlights, flat tabs, and quality-colored item borders.
 
 ## Requirements
 
 - [BetterBags](https://www.curseforge.com/wow/addons/better-bags)
 - [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui)
+
+> [!WARNING]
+> EllesmereUI must be installed and enabled for the theme to appear in BetterBags' theme list.
 
 ## How to enable
 
